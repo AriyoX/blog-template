@@ -5,3 +5,116 @@
 .font-inter {
   font-family: 'Inter', sans-serif;
 }
+
+@keyframes rotate {
+  0% { transform: rotate(0deg) scale(1); }
+  50% { transform: rotate(180deg) scale(1.1); }
+  100% { transform: rotate(360deg) scale(1); }
+}
+
+@keyframes confetti-1 {
+  0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(-120px) rotate(720deg); opacity: 0; }
+}
+
+@keyframes confetti-2 {
+  0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(-80px) rotate(-540deg); opacity: 0; }
+}
+
+@keyframes confetti-3 {
+  0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(-150px) rotate(360deg); opacity: 0; }
+}
+
+.grad-cap-container {
+  position: relative;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.grad-cap-container:hover {
+  transform: translateY(-2px);
+}
+
+.grad-cap-container:hover svg {
+  animation: rotate 1.2s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+/* Generate multiple confetti particles using pseudo-elements */
+.grad-cap-container::before,
+.grad-cap-container::after,
+.grad-cap-container .confetti-1,
+.grad-cap-container .confetti-2,
+.grad-cap-container .confetti-3,
+.grad-cap-container .confetti-4 {
+  content: '';
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Style each confetti particle differently */
+.grad-cap-container::before {
+  background: #60A5FA;
+  left: -10px;
+  top: 50%;
+}
+
+.grad-cap-container::after {
+  background: #34D399;
+  right: -10px;
+  top: 50%;
+}
+
+.grad-cap-container .confetti-1 {
+  background: #F472B6;
+  left: 0;
+  top: 40%;
+}
+
+.grad-cap-container .confetti-2 {
+  background: #FBBF24;
+  right: 0;
+  top: 40%;
+}
+
+.grad-cap-container .confetti-3 {
+  background: #818CF8;
+  left: 50%;
+  top: 30%;
+}
+
+.grad-cap-container .confetti-4 {
+  background: #F87171;
+  right: 50%;
+  top: 30%;
+}
+
+/* Apply animations to confetti on hover */
+.grad-cap-container:hover::before {
+  animation: confetti-1 1.2s ease-out;
+}
+
+.grad-cap-container:hover::after {
+  animation: confetti-2 1.2s ease-out 0.1s;
+}
+
+.grad-cap-container:hover .confetti-1 {
+  animation: confetti-3 1.2s ease-out 0.2s;
+}
+
+.grad-cap-container:hover .confetti-2 {
+  animation: confetti-1 1.2s ease-out 0.3s;
+}
+
+.grad-cap-container:hover .confetti-3 {
+  animation: confetti-2 1.2s ease-out 0.4s;
+}
+
+.grad-cap-container:hover .confetti-4 {
+  animation: confetti-3 1.2s ease-out 0.5s;
+}
