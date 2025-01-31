@@ -31,7 +31,7 @@ export const samplePosts: BlogPost[] = [
     author: teamMembers[0],
     date: "2024-03-15",
     readTime: "3 min read",
-    previewImage: "/images/blog/inception.jpg"
+    previewImage: "/images/blog/sbr.jpg"
   },
   {
     id: "2",

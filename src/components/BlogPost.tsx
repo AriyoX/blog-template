@@ -32,7 +32,7 @@ export function BlogPost({ post, preview = true }: BlogPostProps) {
         </h2>
         
         {post.previewImage && (
-          <div className="relative h-48 mb-4 overflow-hidden rounded-lg">
+          <div className={`relative ${preview ? 'h-48' : 'h-96'} mb-4 overflow-hidden rounded-lg`}>
             <img
               src={post.previewImage}
               alt={post.title}
