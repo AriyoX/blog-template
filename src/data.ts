@@ -74,7 +74,7 @@ export const samplePosts: BlogPost[] = [
     title: "Field Research: School Visit for Baby Steps User Research",
     content: "Today our team visited a local nursery school to conduct interviews and observe early childhood learning in action. This immersive research provided valuable insights into how young children engage with cultural content in an educational setting.\n\nResearch Activities:\n1. Teacher Interviews\n2. Classroom Observations\n3. Interactive Sessions\n4. Environmental Assessment\n\nKey Observations:\n- Children's engagement with traditional songs\n- Current use of digital tools in classrooms\n- Teaching methods for cultural content\n- Attention spans and activity transitions\n\nInterview Highlights:\n- Teachers' perspectives on cultural education\n- Current challenges in early learning\n- Technology integration experiences\n- Suggestions for age-appropriate features\n\nBehavioral Insights:\n- Group learning dynamics\n- Cultural content retention patterns\n- Digital tool interaction comfort\n- Parent-teacher communication needs\n\nNext Steps:\n1. Analyzing observation data\n2. Incorporating teacher feedback\n3. Adapting app features based on findings\n4. Planning follow-up visits",
     author: teamMembers[1],
-    date: "2024-10-19",
+    date: "2024-11-19",
     readTime: "4 min read",
     previewImage: "/images/blog/school.jpg"
    },
