@@ -27,9 +27,9 @@ export const samplePosts: BlogPost[] = [
   {
     id: "1",
     title: "Change Project from Car Pooling App to Interactive Cultural Learning App for Young Children (Baby Steps)",
-    content: "Following a crucial discussion with our supervisor, Dr. Joab Agaba, on August 30th, we made the strategic decision to pivot our project from a car pooling application to 'Baby Steps' - an interactive cultural learning app for young children. This change came after careful consideration of impact, market needs, and the opportunity to contribute to early childhood education in Uganda.\n\nKey factors influencing our decision:\n- Greater social impact potential\n- Identified gap in cultural education tools\n- Alignment with educational technology trends\n- Passion for preserving Ugandan culture\n\nInitial Steps After Pivot:\n1. Redefining project scope and objectives\n2. Research on early childhood education\n3. Cultural content assessment\n4. Technical feasibility analysis\n\nPreliminary Planning:\n- Market research for existing solutions\n- Identifying target age groups\n- Cultural elements to incorporate\n- Technical architecture planning\n\nChallenges to Address:\n- Creating age-appropriate content\n- Ensuring cultural authenticity\n- Designing engaging interfaces for children\n- Making it accessible for rural areas\n\nWe're excited about this new direction and believe Baby Steps will make a meaningful contribution to children's cultural education in Uganda.",
+    content: "Following a crucial discussion with our supervisor, Dr. Joab Agaba, on August 28th, we made the strategic decision to pivot our project from a car pooling application to 'Baby Steps' - an interactive cultural learning app for young children. This change came after careful consideration of impact, market needs, and the opportunity to contribute to early childhood education in Uganda.\n\nKey factors influencing our decision:\n- Greater social impact potential\n- Identified gap in cultural education tools\n- Alignment with educational technology trends\n- Passion for preserving Ugandan culture\n\nInitial Steps After Pivot:\n1. Redefining project scope and objectives\n2. Research on early childhood education\n3. Cultural content assessment\n4. Technical feasibility analysis\n\nPreliminary Planning:\n- Market research for existing solutions\n- Identifying target age groups\n- Cultural elements to incorporate\n- Technical architecture planning\n\nChallenges to Address:\n- Creating age-appropriate content\n- Ensuring cultural authenticity\n- Designing engaging interfaces for children\n- Making it accessible for rural areas\n\nWe're excited about this new direction and believe Baby Steps will make a meaningful contribution to children's cultural education in Uganda.",
     author: teamMembers[2],
-    date: "2024-08-30",
+    date: "2024-08-28",
     readTime: "3 min read",
     previewImage: "/images/blog/baby-steps.jpg"
   },
@@ -95,5 +95,16 @@ export const samplePosts: BlogPost[] = [
     date: "2025-02-12",
     readTime: "4 min read",
     previewImage: "/images/blog/screen.png"
-  }
+  },
+  {
+    id: "9",
+    title: "Designing Baby Steps: Taking Inspiration",
+    content: "As we worked on the Baby Steps project, one of our main goals was to design a game experience that speaks directly to children in their culture, starting with Buganda. We looked at some popular kids’ educational apps and games like Endless Alphabet, Lingokids, and Khan Academy Kids. These apps are fun, colourful, and easy for children to interact with, but they lacked one thing: the culutral aspect.\n\nWe decided to take what worked from these games, simple navigation, playful animations, and rewarding sounds; and combine it with content that will enforce Buganda culture.\n\nSome of the ideas we came up with included:\n- Using Luganda words like instead of foreign examples.\n- Bringing options to have the app UI in Luganda entirely as well as game titles.\n- Including traditional drums and Buganda music as part of the background and feedback sounds.\n- Incorporating folktales and words that many of us grew up hearing from our grandparents.\n\nWe also paid attention to how children interact with the app. Just like in the global apps, we used voice-overs, tap-to-hear features, and simple gestures. But in Baby Steps, those voices are planned to be warm, familiar, and Luganda-speaking—like an auntie or jajja reading a story.\n\nThis blog post marks a key point in our final year project—moving from research and inspiration to real design decisions. As we continue building, we remain focused on one goal: creating a digital learning experience for children that enables them to learn their culture.",
+    author: teamMembers[0],
+    date: "2025-03-26",
+    readTime: "4 min read",
+    previewImage: "/images/blog/inspiration.jpeg"
+}
+
+
 ];
