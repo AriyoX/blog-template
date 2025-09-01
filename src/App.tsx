@@ -42,8 +42,8 @@ function HomePage() {
                 <GraduationCap className="h-8 w-8 text-blue-600 dark:text-blue-400" />
               </div>
               <div className="ml-4">
-                <h1 className="text-xl font-bold text-gray-900 dark:text-white">BSE25-2</h1>
-                <p className="text-sm text-gray-600 dark:text-gray-400">Blog for Baby Steps: Interactive Early Cultural Learning App</p>
+                <h1 className="text-xl font-bold text-gray-900 dark:text-white">Project</h1>
+                <p className="text-sm text-gray-600 dark:text-gray-400">Modern Blog Template</p>
               </div>
             </div>
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 w-full sm:w-auto">
